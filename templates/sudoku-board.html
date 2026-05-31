@@ -1,0 +1,9 @@
+<section class="sudoku-board">
+  {% for cell in cells %}
+  <div
+    data-island="cell"
+    data-value="{{cell.value}}"
+    data-open="{{cell.open}}"
+  ></div>
+  {% endfor %}
+</section>

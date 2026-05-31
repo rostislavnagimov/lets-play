@@ -1,0 +1,19 @@
+[package]
+name = "axum"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+redb = "2"
+askama = { version = "0.12", features = ["with-axum"] }
+askama_axum = "0.4"
+serde = { version = "1", features = ["derive"] }
+bincode = "1"
+anyhow = "1.0.102"
+base64 = "0.22.1"
+serde_json = "1.0.149"
+reqwest = { version = "0.12", features = ["json"] }
+bs58 = "0.5"
+
